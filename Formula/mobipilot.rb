@@ -3,7 +3,7 @@ class Mobipilot < Formula
   homepage "https://github.com/BuiHung1612/mobile-agent"
   url "https://github.com/BuiHung1612/mobile-agent/releases/download/v0.1.0-alpha.2/mobipilot-aarch64-apple-darwin.tar.gz"
   version "0.1.0-alpha.2"
-  sha256 "7906213b7f02418be4acc0a29e44cc3e631739056fb79cf5120d52287c842ea7"
+  sha256 "1f12cc927a2bce580d53389815553aecee75e2b62c8705cf97b926324bffbe87"
   license "MIT"
 
   depends_on arch: :arm64
