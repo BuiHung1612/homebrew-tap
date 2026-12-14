@@ -1,9 +1,9 @@
 class Mobipilot < Formula
   desc "Drive iOS Simulators and Android devices through the accessibility tree"
   homepage "https://github.com/BuiHung1612/mobipilot"
-  url "https://github.com/BuiHung1612/mobipilot/releases/download/v0.1.0-alpha.7/mobipilot-aarch64-apple-darwin.tar.gz"
-  version "0.1.0-alpha.7"
-  sha256 "9488143a3a3933adc6e0178616306ddd4038697552db34bbb04e4d0b1ce47bea"
+  url "https://github.com/BuiHung1612/mobipilot/releases/download/v0.1.0-alpha.9/mobipilot-aarch64-apple-darwin.tar.gz"
+  version "0.1.0-alpha.9"
+  sha256 "999b718605eaa82f7890be53ee930a8e4a50af4a1d8976f3d55b5033169eba8c"
   license "MIT"
 
   depends_on arch: :arm64
